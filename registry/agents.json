@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "defaultExclude": [
+    ".git",
+    ".DS_Store",
+    "*.bak",
+    "*state.json"
+  ],
+  "agents": [
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "rules": [
+        { "linkName": "claude-code/CLAUDE.md", "path": "~/.claude/CLAUDE.md" }
+      ],
+      "autoMemories": [
+        {
+          "linkName": "claude-code",
+          "path": "~/.claude/memory",
+          "writable": true,
+          "note": "plain local Markdown"
+        }
+      ]
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "rules": [
+        { "linkName": "codex/AGENTS.md", "path": "~/.codex/AGENTS.md" }
+      ],
+      "autoMemories": [
+        {
+          "linkName": "codex",
+          "path": "~/.codex/memories",
+          "writable": false,
+          "note": "derived from SQLite & rollouts",
+          "exclude": [
+            "extensions/ad_hoc/instructions.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "rules": [
+        {
+          "linkName": "cursor",
+          "path": "~/.cursor/rules",
+          "note": "global user rules directory (.mdc/.md)"
+        }
+      ],
+      "autoMemories": []
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf",
+      "rules": [
+        { "linkName": "windsurf/global_rules.md", "path": "~/.codeium/windsurf/memories/global_rules.md" }
+      ],
+      "autoMemories": []
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI",
+      "rules": [
+        { "linkName": "gemini-cli/GEMINI.md", "path": "~/.gemini/GEMINI.md" }
+      ],
+      "autoMemories": []
+    },
+    {
+      "id": "cline",
+      "name": "Cline",
+      "rules": [
+        { "linkName": "cline/rules", "path": "~/.cline/rules" },
+        { "linkName": "cline/documents-rules", "path": "~/Documents/Cline/Rules" }
+      ],
+      "autoMemories": []
+    },
+    {
+      "id": "roo-code",
+      "name": "Roo Code",
+      "rules": [
+        { "linkName": "roo-code", "path": "~/.roo/rules" }
+      ],
+      "autoMemories": []
+    },
+    {
+      "id": "kiro",
+      "name": "Kiro",
+      "rules": [
+        { "linkName": "kiro", "path": "~/.kiro/steering" }
+      ],
+      "autoMemories": []
+    },
+    {
+      "id": "trae",
+      "name": "Trae",
+      "rules": [
+        { "linkName": "trae", "path": "~/.trae/user_rules" }
+      ],
+      "autoMemories": []
+    },
+    {
+      "id": "continue",
+      "name": "Continue",
+      "rules": [
+        { "linkName": "continue", "path": "~/.continue/rules" }
+      ],
+      "autoMemories": []
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "rules": [
+        { "linkName": "opencode/AGENTS.md", "path": "~/.config/opencode/AGENTS.md" }
+      ],
+      "autoMemories": []
+    },
+    {
+      "id": "deepseek-harness",
+      "name": "DeepSeek Harness",
+      "rules": [
+        { "linkName": "deepseek-harness/AGENTS.md", "path": "~/.dsh/AGENTS.md" }
+      ],
+      "autoMemories": [
+        {
+          "linkName": "deepseek-harness",
+          "path": "~/.dsh/memories",
+          "writable": false,
+          "note": "plugin state JSON"
+        }
+      ]
+    },
+    {
+      "id": "antigravity",
+      "name": "Antigravity",
+      "rules": [
+        { "linkName": "antigravity/AGENTS.md", "path": "~/.gemini/config/AGENTS.md" }
+      ],
+      "autoMemories": []
+    },
+    {
+      "id": "workbuddy",
+      "name": "WorkBuddy",
+      "rules": [
+        { "linkName": "workbuddy/MEMORY.md", "path": "~/.workbuddy/MEMORY.md" },
+        { "linkName": "workbuddy/USER.md", "path": "~/.workbuddy/USER.md" }
+      ],
+      "autoMemories": [
+        {
+          "linkName": "workbuddy",
+          "path": "~/.workbuddy/memory",
+          "writable": false,
+          "note": "cloud-synced snapshot with RAW_JSON"
+        }
+      ]
+    },
+    {
+      "id": "codebuddy",
+      "name": "CodeBuddy",
+      "rules": [
+        { "linkName": "codebuddy/CODEBUDDY.md", "path": "~/.codebuddy/CODEBUDDY.md" }
+      ],
+      "autoMemories": [
+        {
+          "linkName": "codebuddy",
+          "path": "~/.codebuddy/memery",
+          "writable": false,
+          "note": "cloud-synced snapshot with RAW_JSON"
+        }
+      ]
+    }
+  ]
+}

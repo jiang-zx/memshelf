@@ -1,0 +1,48 @@
+{
+  "name": "memshelf",
+  "version": "0.1.0",
+  "description": "One shelf for every AI agent's memory — non-invasive symlink hub with a built-in AGENTS.md curator guide.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "ai-agent",
+    "memory",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "agents-md",
+    "claude-md",
+    "codebuddy",
+    "workbuddy",
+    "symlink",
+    "cli"
+  ],
+  "bin": {
+    "memshelf": "./dist/cli.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist",
+    "registry",
+    "templates",
+    "README.md",
+    "README.zh-CN.md",
+    "CONTRIBUTING.md",
+    "CONTRIBUTING.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}

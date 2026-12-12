@@ -1,0 +1,6 @@
+# Protect personal agent memories from accidental public git pushes
+baseline.md
+archive/
+rules/
+auto-memories/
+.DS_Store

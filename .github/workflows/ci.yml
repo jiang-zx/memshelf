@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-smoke:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [20, 22]
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build TypeScript
+        run: npm run build
+
+      - name: Validate registry/agents.json
+        run: node -e "const r = JSON.parse(require('fs').readFileSync('registry/agents.json','utf8')); if (!Array.isArray(r.agents) || !r.agents.length) process.exit(1); console.log('Validated', r.agents.length, 'agents');"
+
+      - name: CLI smoke test
+        run: |
+          node dist/cli.js --version
+          node dist/cli.js --help
+          node dist/cli.js scan
