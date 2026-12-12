@@ -44,5 +44,10 @@
   "devDependencies": {
     "@types/node": "^22.10.0",
     "typescript": "^5.7.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jiang-zx/memshelf.git"
+  },
+  "homepage": "https://github.com/jiang-zx/memshelf#readme"
 }
