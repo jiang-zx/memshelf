@@ -1,6 +1,6 @@
 {
   "name": "memshelf",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "One shelf for every AI agent's memory — non-invasive symlink hub with a built-in AGENTS.md curator guide.",
   "type": "module",
   "license": "MIT",
