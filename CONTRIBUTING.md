@@ -34,6 +34,7 @@ node dist/cli.js init --dry-run
 
 ## Guidelines
 
+- **Cross-agent scope only**: Single-agent memory belongs to each agent's own native system; do not add features that replace or duplicate a single agent's memory engine.
 - Keep `memshelf` **zero runtime dependencies** in v0.1.
 - Never move, rename, or overwrite users' native agent memory files.
 - Keep `README.md` and `README.zh-CN.md` in sync when adding CLI flags or commands.

@@ -8,6 +8,12 @@ Every AI coding & personal agent keeps its own rules and auto-memory files (`CLA
 
 **memshelf** takes a zero-invasion approach: **reverse-symlink writable rules into `~/.memshelf/rules/<agent>/`**, keep read-only DB/cloud auto-memories as **physically disconnected one-way read-only snapshot copies (`chmod a-w`)**, and drop a lean **`AGENTS.md`** plus two project-scoped skills (**`.agents/skills/`**, symlinked to `.claude/skills`) inside the hub. Zero global context bloat — whenever you open `~/.memshelf/` with any agent, it discovers the skills on demand.
 
+## Core Design Philosophy
+
+**Single-agent memory will inevitably be solved well by each agent natively — `memshelf` focuses exclusively on cross-agent memory.**
+
+Every AI agent is rapidly improving its own native memory capabilities (extraction, storage, retrieval, and updates). Rather than reinventing, taking over, or replacing any single agent's memory system, `memshelf` stays strictly in the **cross-agent layer** — solving memory silos, preference drift, rule conflicts, and shared pattern distillation when working across multiple agents.
+
 ## Quick Start
 
 ```bash
